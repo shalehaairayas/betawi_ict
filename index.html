@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ✏️ Edit judul tab browser di sini -->
+  <title>Betawi Culture</title>
+
+  <!-- Hubungkan ke file CSS (harus satu folder) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================================================================
+     HERO
+     ✏️ Edit teks judul di <h1> dan sub-judul di <p class="hero-sub">
+     ================================================================ -->
+<section class="hero">
+  <div class="hero-batik"></div>
+  <div class="hero-emoji">₊˚⊹౨ৎ ₊˚⊹</div>
+  <h1>The Uniqueness and Richness of Betawi Culture</h1>
+  <p class="hero-sub">
+    Exploring the rich and colorful traditions, cuisine, dance<br>
+    and ancestral heritage of Jakarta's indigenous people
+  </p>
+  <p class="hero-scroll">▼ &nbsp; swipe up &nbsp; ▼</p>
+</section>
+
+
+<!-- ================================================================
+     NAVIGASI — ✏️ Tambah/hapus <a> untuk mengubah menu
+     ================================================================ -->
+<nav>
+  <a href="#budaya">🏛 Culture</a>
+  <a href="#makanan">🍽 Foods</a>
+  <a href="#tradisi">🎊 Tradition</a>
+  <a href="#tarian">💃 Dance</a>
+  <a href="#baju">👘 Traditional Dress</a>
+</nav>
+
+
+<!-- ================================================================
+     SECTION 1 — TENTANG BUDAYA BETAWI
+     ✏️ Edit paragraf di <p class="teks-intro"> untuk mengubah isi teks
+     ================================================================ -->
+<section id="budaya" class="seksi seksi-budaya fade-up">
+
+  <div class="judul-seksi">
+    <span class="judul-ikon">🏛</span>
+    <h2>About Betawi Culture</h2>
+  </div>
+  <div class="garis-judul"></div>
+
+  <!-- ✏️ EDIT PARAGRAF PENJELASAN DI SINI -->
+  <p class="teks-intro">
+    <strong>Betawi</strong> Betawi are an ethnic group native to Jakarta, born from a remarkable blend of various ethnicities and cultures—Malay, Arab, Chinese, Indian, Portuguese, and Dutch. 
+    This diversity forms the unique Betawi identity: warm, humorous, religious, and rich in artistic expression.
+  </p>
+  <p class="teks-intro">
+    The distinctive Betawi Malay language, the arts of gambang kromong, lenong, and ondel-ondel, the richly spiced cuisine, and the magnificent traditional wedding ceremonies—all reflect 
+    the cultural acculturation that has taken place for centuries in Jakarta. Despite the constant advance of modernization, the Betawi people continue to preserve their ancestral heritage with pride.
+  </p>
+
+  <!-- Grid kartu info budaya -->
+  <div class="grid-kartu">
+
+    <!-- ✏️ KARTU INFO: Ubah src gambar, judul, deskripsi, teks kartu -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Bahasa Betawi"
+      data-deskripsi="Betawi is a Malay dialect influenced by Chinese Hokkien, Arabic, Dutch, and Portuguese. Its distinctive features include word endings that often change to '-e' and unique vocabulary such as 'nyokap' (mother), 'bokap' (father), 'gue' (me), and 'ente' (you). This language became the forerunner of modern Indonesian slang."
+      data-img="image/kota tua.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/kota tua.jpeg"
+          alt="Bahasa Betawi"
+          onerror="this.src='https://placehold.co/480x210/0984E3/fff?text=Bahasa+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-biru">Sejarah</span>
+        <h3>Origins of Betawi</h3>
+        <p>Born in Batavia — a cosmopolitan port city that brought together hundreds of world cultures.</p>
+      </div>
+    </div>
+
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Betawi Traditional House"
+      data-deskripsi="The Betawi traditional house is known as the Kebaya House or Bapang House. Its distinctive features include a saddle-shaped roof that curves like the folds of a kebaya, a wide porch (veranda), and carved wooden ornaments on the doors and windows. The house is typically white with green or blue accents. It is designed for tropical climates with good cross-ventilation."
+      data-img="image/rumah betawi.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/rumah betawi.jpeg"
+          alt="Rumah Adat Betawi"
+          onerror="this.src='https://placehold.co/480x210/0984E3/fff?text=Rumah+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-biru">Arsitektur</span>
+        <h3>Kebaya house</h3>
+        <p> Traditional houses have curved gable roofs with wide verandas and beautiful wood carvings.</p>
+      </div>
+    </div>
+
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Betawi Silat (Striking Game)"
+      data-deskripsi="Maen Pukulan is a traditional Betawi martial art that combines fast movements, open-handed strikes, and ground techniques. Unlike Sundanese or Minang pencak silat, Maen Pukulan Betawi emphasizes efficiency and speed. It is used in the Palang Pintu ceremony during Betawi traditional wedding processions."
+      data-img="image/silat.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/silat.jpeg"
+          alt="Playing Punch"
+          onerror="this.src='https://placehold.co/480x210/0984E3/fff?text=Maen+Pukulan'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-biru">Self-defense</span>
+        <h3>Playing Punch</h3>
+        <p>A nimble and efficient Betawi martial art, practiced in Palang Pintu.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 2 — MAKANAN KHAS BETAWI
+     ✏️ Edit src gambar, data-img, data-judul, data-deskripsi, teks kartu
+     ================================================================ -->
+<section id="makanan" class="seksi seksi-makanan fade-up">
+
+  <div class="judul-seksi">
+    <span class="judul-ikon">🍽</span>
+    <h2>Betawi Specialties</h2>
+  </div>
+  <div class="garis-judul"></div>
+
+  <!-- ✏️ EDIT PENJELASAN MAKANAN DI SINI -->
+  <p class="teks-intro">
+    Betawi cuisine is a delightful blend of flavors—the savory flavors of coconut milk,
+    the spiciness of spices, and the sweetness of sweetness blend in perfect harmony. 
+    Each dish carries a long history of the intersection of cultures in Batavia.
+  </p>
+
+  <div class="grid-kartu">
+
+    <!-- KERAK TELOR -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Kerak Telor"
+      data-deskripsi="Kerak Telor is a legendary Betawi snack made from white sticky rice, duck or chicken eggs, ebi (dried shrimp), and grated coconut. It's cooked over a charcoal stove, flipping the pan to brown the top. It has a savory-sweet flavor with a distinctive charcoal aroma. It's now a culinary icon at the annual Jakarta Fair."
+      data-img="image/kerak telor.jpg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/kerak telor.jpg"
+          alt="Kerak Telor Betawi"
+          onerror="this.src='https://placehold.co/480x210/D62828/fff?text=Kerak+Telor'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-merah">Jajanan</span>
+        <h3>Kerak Telor</h3>
+        <p>Charcoal-grilled sticky rice omelette with shrimp and serundeng — a PRJ icon!</p>
+      </div>
+    </div>
+
+    <!-- SOTO BETAWI -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Soto Betawi"
+      data-deskripsi="Soto Betawi is a soup with coconut milk or milk-based sauce rich in selected spices. It consists of beef, offal (lungs, tripe, intestines), fried potatoes, tomatoes, and melinjo crackers. It is served hot with lime juice, chili sauce, and fried onions. Its creamy and savory broth sets Soto Betawi apart from all other types of soto in Indonesia."
+      data-img="image/soto betawi.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/soto betawi.jpeg"
+          alt="Soto Betawi"
+          onerror="this.src='https://placehold.co/480x210/D62828/fff?text=Soto+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-merah">Sup</span>
+        <h3>Soto Betawi</h3>
+        <p>Creamy, savory coconut milk sauce full of spices with selected beef and offal.</p>
+      </div>
+    </div>
+
+    <!-- ASINAN BETAWI -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Asinan Betawi"
+      data-deskripsi="Betawi pickles contain a mix of fresh vegetables—salted mustard greens, bean sprouts, lettuce, carrots, tofu, and cucumber—topped with a sweet and sour peanut sauce. Served cold with crispy yellow noodle crackers and red crackers. The combination of sweet, sour, and spicy flavors and crunchy texture makes it a very refreshing afternoon snack in Jakarta's hot weather."
+      data-img="image/asinan betawi.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/asinan betawi.jpeg"
+          alt="Asinan Betawi"
+          onerror="this.src='https://placehold.co/480x210/D62828/fff?text=Asinan+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-merah">Salad</span>
+        <h3>Asinan Betawi</h3>
+        <p>Fresh vegetables in a sweet-sour-spicy peanut sauce, a fresh snack typical of Jakarta.</p>
+      </div>
+    </div>
+
+    <!-- BIR PLETOK -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Bir Pletok"
+      data-deskripsi="Pletok Beer is a traditional non-alcoholic Betawi herbal drink made from selected spices: ginger, lemongrass, cinnamon, cardamom, nutmeg, cloves, and sappanwood, which gives it its natural red color. Served hot or cold, it has a warm, spicy, and refreshing taste. It's called "bir" because of the old-fashioned way of serving it: shaking the bottle until it makes a pletok-pletok sound."
+      data-img="image/bir pletok.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/bir pletok.jpeg"
+          alt="Bir Pletok"
+          onerror="this.src='https://placehold.co/480x210/D62828/fff?text=Bir+Pletok'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-merah">Drink</span>
+        <h3>Bir Pletok</h3>
+        <p>A refreshing red spiced herbal drink — a Betawi non-alcoholic beer.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 3 — TRADISI BETAWI
+     ================================================================ -->
+<section id="tradisi" class="seksi seksi-tradisi fade-up">
+
+  <div class="judul-seksi">
+    <span class="judul-ikon">🎊</span>
+    <h2>Betawi Tradition</h2>
+  </div>
+  <div class="garis-judul"></div>
+
+  <!-- ✏️ EDIT PENJELASAN TRADISI DI SINI -->
+  <p class="teks-intro">
+    Betawi traditions are a beautiful mosaic of diverse cultural
+    influences blended harmoniously. From colorful wedding rituals 
+    to heart-pounding folk performances, to spiritual symbols passed down through generations.
+  </p>
+
+  <div class="grid-kartu">
+
+    <!-- ONDEL-ONDEL -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Ondel-Ondel"
+      data-deskripsi="Ondel-Ondel are giant puppets, approximately 2.5 meters tall, that are the most famous icon of Betawi culture. Made from a woven bamboo frame, they are worn by a dancer. Their faces are made of wood with stern expressions, painted red (for men) and white (for women). Formerly used as wards of disaster and to guard villages from evil spirits, they are now a popular form of entertainment at various festivals and wedding processions."
+      data-img="image/ondel ondel.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/ondel ondel.jpeg"
+          alt="Ondel-Ondel Betawi"
+          onerror="this.src='https://placehold.co/480x210/20BF6B/fff?text=Ondel-Ondel'"/>
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-hijau">Icon Betawi</span>
+        <h3>Ondel-Ondel</h3>
+        <p>Giant dolls guarding the village, a symbol of courage and unity of the Betawi people.</p>
+      </div>
+    </div>
+
+    <!-- PALANG PINTU -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Doorstop"
+      data-deskripsi="The Palang Pintu (door barrier) is a Betawi traditional procession that is mandatory at weddings. The groom's entourage must overcome a barrier, a challenge posed by the bride's side: a martial arts duel (Maen Pukulan) and a witty, humorous pantun contest. Men who wish to marry a Betawi woman must prove brave, agile, and articulate. This tradition symbolizes that a worthy man is both strong and wise.."
+      data-img="image/palang pintu.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/palang pintu.jpeg"
+          alt="Palang Pintu Betawi"
+          onerror="this.src='https://placehold.co/480x210/20BF6B/fff?text=Palang+Pintu'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-hijau">Pernikahan</span>
+        <h3>Palang Pintu</h3>
+        <p>Silat and pantun rituals in marriage — men must prove their courage!</p>
+      </div>
+    </div>
+
+    <!-- LENONG -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Lenong Betawi"
+      data-deskripsi="Lenong is a Betawi folk theater that combines improvised dialogue, dance, and gambang kromong music. There are two types: Lenong Denes, which presents stories of royalty/nobility, and Lenong Preman, which depicts the lives of ordinary people with hilarious humor. The performers (panjak) are renowned for their spontaneous humor and sharp yet entertaining social satire. Lenong is a traditional Betawi folk entertainment that has existed since the 19th century."
+      data-img="image/lenong.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/lenong.jpeg"
+          alt="Lenong Betawi"
+          onerror="this.src='https://placehold.co/480x210/20BF6B/fff?text=Lenong+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-hijau">Teater</span>
+        <h3>Lenong</h3>
+        <p>19th-century folk theatre — improvisation, social satire, and laugh-out-loud laughter.</p>
+      </div>
+    </div>
+
+    <!-- GAMBANG KROMONG -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Gambang Kromong"
+      data-deskripsi="Gambang Kromong is a traditional Betawi orchestral music that is a blend of Chinese and Malay instruments. The instruments include the gambang (a wooden instrument), kromong (a small gong), large gong, drums, kempul (a gong), kecrek (a gong), and Chinese stringed instruments such as the tehyan, kongahyan, and sukong. Gambang Kromong usually accompanies lenong performances, the cokek dance, and Betawi traditional ceremonies."
+      data-img="image/gambang kromong.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/gambang kromong.jpeg"
+          onerror="this.src='https://placehold.co/480x210/20BF6B/fff?text=Gambang+Kromong'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-hijau">Musik</span>
+        <h3>Gambang Kromong</h3>
+        <p>Betawi Chinese-Malay Orchestra — a harmonious blend of notes.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 4 — TARIAN BETAWI
+     ================================================================ -->
+<section id="tarian" class="seksi seksi-tarian fade-up">
+
+  <div class="judul-seksi">
+    <span class="judul-ikon">💃</span>
+    <h2>Tarian Betawi</h2>
+  </div>
+  <div class="garis-judul"></div>
+
+  <!-- ✏️ EDIT PENJELASAN TARIAN DI SINI -->
+  <p class="teks-intro">
+    Betawi dance is a blend of dynamic movements, glittering costumes, and passionate expressions.
+    Each dance carries a profound philosophy that reflects the values ​​of life,
+    spirituality, and the joy of the Betawi people.
+  </p>
+
+  <div class="grid-kartu">
+
+    <!-- TARI TOPENG -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Tari Topeng Betawi"
+      data-deskripsi="The Betawi Mask Dance is a classical dance in which the dancers wear colorful masks, each representing a different character. The five main masks are: Panji (white, pure, and refined), Samba/Pamindo (yellowish-white, lively, and cheerful), Rumyang (pink-orange, gentle, and mature), Temenggung/Patih (brown, dignified, and wise), and Klana/Rahwana (dark red, arrogant, and lustful). This dance is usually accompanied by the traditional Betawi Mask Gamelan."
+      data-img="image/tari topeng.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/tari topeng.jpeg"
+          alt="Tari Topeng Betawi"
+          onerror="this.src='https://placehold.co/480x210/C49A00/fff?text=Tari+Topeng+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-kuning">Klasik</span>
+        <h3>Tari Topeng</h3>
+        <p>Five masks, five characters of the human soul — the most iconic Betawi dance.</p>
+      </div>
+    </div>
+
+    <!-- TARI COKEK -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Tari Cokek"
+      data-deskripsi="Tari Cokek adalah tarian pergaulan sosial Betawi yang merupakan hasil akulturasi budaya Tionghoa-Betawi. Penari perempuan (disebut 'cokek') menari berpasangan dengan tamu laki-laki yang hadir dalam suatu perayaan. Gerakannya lemah gemulai namun penuh ekspresi: langkah kecil, kibasan selendang, dan pandangan mata yang komunikatif. Diiringi musik gambang kromong, tarian ini mencerminkan semangat keramahan dan kebersamaan budaya Betawi."
+      data-img="image/tari cokek.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/tari cokek.jpeg"
+          alt="Tari Cokek Betawi"
+          onerror="this.src='https://placehold.co/480x210/C49A00/fff?text=Tari+Cokek'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-kuning">Pergaulan</span>
+        <h3>Tari Cokek</h3>
+        <p>A social dance performed in pairs, a flexible blend of Chinese-Betawi culture.</p>
+      </div>
+    </div>
+
+    <!-- TARI YAPONG -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Tari Yapong"
+      data-deskripsi="The Yapong dance is a new Betawi dance created by Bagong Kussudiardja in 1977 to celebrate Jakarta's anniversary. Its name comes from the words 'ya' (a cry in the accompanying song) and 'pong' (the sound of a drum). Its movements combine elements of Betawi, Sundanese, and Javanese dance with an energetic spirit and strikingly colored costumes. It is now a mandatory dance at various official events in Jakarta."
+      data-img="image/tari yapong.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/tari yapong.jpeg"
+          onerror="this.src='https://placehold.co/480x210/C49A00/fff?text=Tari+Yapong'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-kuning">Kreasi</span>
+        <h3>Tari Yapong</h3>
+        <p>Jakarta's energetic birthday dance — born in 1977, still captivating today.</p>
+      </div>
+    </div>
+
+    <!-- TARI ZAPIN -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Tari Zapin Betawi"
+      data-deskripsi="The Betawi Zapin dance is an Arab-Malay influenced dance that arrived through the Arab and Malay communities that settled in Betawi in the 17th century. The movements are foot-centric with fast, regular steps, while the hands move smoothly and elegantly. The musical accompaniment uses the gambus (Arabic guitar), marawis, and tambourine. Betawi Zapin is often performed at weddings and Islamic religious celebrations."
+      data-img="image/tari zapin.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/tari zapin.jpeg"
+          alt="Tari Zapin Betawi"
+          onerror="this.src='https://placehold.co/480x210/C49A00/fff?text=Tari+Zapin'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-kuning">Religius</span>
+        <h3>Tari Zapin</h3>
+        <p>A graceful Arab-Malay dance, accompanied by a harp in Islamic nuances.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 5 — BAJU ADAT BETAWI
+     ================================================================ -->
+<section id="baju" class="seksi seksi-baju fade-up">
+
+  <div class="judul-seksi">
+    <span class="judul-ikon">👘</span>
+    <h2>Baju Adat Betawi</h2>
+  </div>
+  <div class="garis-judul"></div>
+
+  <!-- ✏️ EDIT PENJELASAN BAJU ADAT DI SINI -->
+  <p class="teks-intro">
+    Betawi traditional clothing is a clear testament to the richness of cultural acculturation—Arab,
+Chinese, Malay, and European influences blend into distinctive, luxurious, and meaningful attire.
+Every piece of fabric and every accessory tells a story of Betawi history.
+  </p>
+
+  <div class="grid-kartu">
+
+    <!-- KEBAYA ENCIM -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Kebaya Encim"
+      data-deskripsi="Kebaya Encim is Betawi women's clothing which is influenced by Peranakan Chinese culture. Made of tile, brocade, or thin silk in bright colors — pink, light blue, mint green, or yellow — with delicate floral embroidery throughout. Combined with Betawi batik cloth with a distinctive pattern (bamboo shoots, slopes) as a bottom, and gold accessories studded with jewels as a complement. This kebaya symbolizes the elegance and refinement of Betawi women."
+      data-img="image/kebaya encim.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/kebaya encim.jpeg"
+          alt="Kebaya Encim Betawi"
+          onerror="this.src='https://placehold.co/480x210/FF6B9D/fff?text=Kebaya+Encim'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-jambon">Wanita</span>
+        <h3>Kebaya Encim</h3>
+        <p>Sheer kebaya embroidered with beautiful flowers — an elegant Chinese Peranakan influence.</p>
+      </div>
+    </div>
+
+    <!-- BAJU SADARIAH -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Baju Sadariah"
+      data-deskripsi="The Sadariah shirt (also called the Baju Tikim or Gamis Betawi) is the everyday attire of Betawi men, influenced by Arab culture. It consists of a long white shirt with a round collar, batik trousers with a woven motif, a black peci or white cap on the head, and a songket or batik sarong wrapped around the waist. This attire reflects the devotion to Islam and the simplicity of the Betawi man's lifestyle."
+      data-img="image/baju sadariah.jpg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/baju sadariah.jpg"
+          alt="Baju Sadariah Pria Betawi"
+          onerror="this.src='https://placehold.co/480x210/FF6B9D/fff?text=Baju+Sadariah'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-jambon">Pria</span>
+        <h3>Baju Sadariah</h3>
+        <p>Betawi men's white robe with Arab influence — a symbol of obedience and simplicity.</p>
+      </div>
+    </div>
+
+    <!-- PAKAIAN PENGANTIN -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Pakaian Pengantin Betawi"
+      data-deskripsi="Betawi wedding attire is the most luxurious and colorful of all Betawi traditional attire. The bride (none mantu) wears a red velvet baju kurung adorned with gold beads and sequins, a siger kembang goyang (a headdress), and heavy Chinese-style makeup. The groom (abang mantu) wears a long, brightly colored velvet robe, a turban around his head, and a sacred keris (hereditary dagger) at his waist. Red dominates as a symbol of courage and happiness."
+      data-img="image/pakaian pengantin.jpeg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/pakaian pengantin.jpeg"
+          alt="Pengantin Betawi"
+          onerror="this.src='https://placehold.co/480x210/FF6B9D/fff?text=Pengantin+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-jambon">Pengantin</span>
+        <h3>Pakaian Pengantin</h3>
+        <p>Luxurious red velvet adorned with gold beads — the most stunning Betawi bride!</p>
+      </div>
+    </div>
+
+    <!-- BATIK BETAWI -->
+    <div class="kartu fade-up" onclick="bukaModal(this)"
+      data-judul="Batik Betawi"
+      data-deskripsi="Betawi batik has distinctive motifs that reflect the life and culture of Jakarta: the ondel-ondel motif, the Nusa Kelapa motif (the city's icon), the pucuk rebung motif, the salak condet motif, the langka kawung motif, and the rasamala motif. The colors tend to be bright and bold—red, yellow, green, and blue blend together in dynamic compositions. Betawi batik has officially been recognized as an intangible cultural heritage of Indonesia."
+      data-img="image/batik betawi.jpg">
+      <div class="kartu-gambar-wrap">
+        <img
+          src="image/batik betawi.jpg"
+          alt="Batik Betawi"
+          onerror="this.src='https://placehold.co/480x210/FF6B9D/fff?text=Batik+Betawi'" />
+      </div>
+      <div class="kartu-isi">
+        <span class="label label-jambon">Kain</span>
+        <h3>Batik Betawi</h3>
+        <p>Brightly colored ondel-ondel and coconut tree motifs — Jakarta's heritage textiles.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     MODAL POPUP — Jangan ubah strukturnya
+     (konten diisi otomatis dari data-* di kartu)
+     ================================================================ -->
+<div class="modal-overlay" id="modal" onclick="klikOverlay(event)">
+  <div class="modal-kotak">
+    <button class="modal-x" onclick="tutupModal()">✕</button>
+    <img class="modal-gambar" id="modal-img" src="" alt="" />
+    <div class="modal-isi">
+      <h3 id="modal-judul"></h3>
+      <p  id="modal-teks"></p>
+      <button class="modal-tutup" onclick="tutupModal()">✕ Tutup</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================================================================
+     FOOTER
+     ✏️ Edit teks footer di sini
+     ================================================================ -->
+<footer>
+  <div class="footer-logo">🎭 Budaya Betawi</div>
+  <div class="footer-warna">
+    <span class="dot-warna"></span>
+    <span class="dot-warna"></span>
+    <span class="dot-warna"></span>
+    <span class="dot-warna"></span>
+    <span class="dot-warna"></span>
+  </div>
+  <p>The ancestral heritage of the Capital City that we must protect together</p>
+  <p style="margin-top:6px;">🏙 Jakarta · Made with ❤️ to preserve Nusantara culture</p>
+</footer>
+
+
+<!-- ================================================================
+     JAVASCRIPT — Animasi ripple, modal popup, scroll fade-up
+     (tidak perlu diedit)
+     ================================================================ -->
+<script>
+  /* ---- Efek ripple saat kartu diklik ---- */
+  document.querySelectorAll('.kartu').forEach(kartu => {
+    kartu.addEventListener('click', function(e) {
+      // Hapus ripple lama
+      const lama = kartu.querySelector('.ripple');
+      if (lama) lama.remove();
+
+      const ripple = document.createElement('span');
+      ripple.classList.add('ripple');
+      const rect = kartu.getBoundingClientRect();
+      const ukuran = Math.max(rect.width, rect.height);
+      ripple.style.cssText = `
+        width:${ukuran}px; height:${ukuran}px;
+        left:${e.clientX - rect.left - ukuran/2}px;
+        top:${e.clientY - rect.top  - ukuran/2}px;
+      `;
+      kartu.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 700);
+    });
+  });
+
+  /* ---- Buka modal ---- */
+  function bukaModal(el) {
+    document.getElementById('modal-judul').textContent = el.dataset.judul;
+    document.getElementById('modal-teks').textContent  = el.dataset.deskripsi;
+    const img = document.getElementById('modal-img');
+    img.src = el.dataset.img;
+    img.alt = el.dataset.judul;
+    document.getElementById('modal').classList.add('aktif');
+    document.body.style.overflow = 'hidden';
+  }
+
+  /* ---- Tutup modal ---- */
+  function tutupModal() {
+    document.getElementById('modal').classList.remove('aktif');
+    document.body.style.overflow = '';
+  }
+
+  function klikOverlay(e) {
+    if (e.target === document.getElementById('modal')) tutupModal();
+  }
+
+  /* Tombol Escape untuk tutup modal */
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') tutupModal();
+  });
+
+  /* ---- Scroll animasi fade-up ---- */
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('terlihat');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>
